@@ -1,0 +1,23 @@
+﻿# Dependencies
+node_modules/
+__pycache__/
+venv/
+.venv/
+
+# Build outputs
+dist/
+build/
+target/
+*.o
+*.obj
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
